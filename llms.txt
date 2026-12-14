@@ -5,9 +5,9 @@
 
 ## Packing
 Fit shapes into the smallest container.
-- [Polygons in polygons](https://jonathangun.github.io/friedman-packing-certificates/): our submissions to Erich Friedman's Packing Center.
+- [Polygons in polygons](https://jonathangun.github.io/friedman-packing-certificates/): my submissions to Erich Friedman's Packing Center.
 - [Squares in a square](https://jonathangun.github.io/square-packing-upper-bounds/): five records at squaremath.org, built on Tomáš Kodaj's packings.
-- [Polyhedra in polyhedra](https://jonathangun.github.io/polyhedra-in-polyhedra/): our submissions to the Polyhedra in Polyhedra wiki.
+- [Polyhedra in polyhedra](https://jonathangun.github.io/polyhedra-in-polyhedra/): my submissions to the Polyhedra in Polyhedra wiki.
 - [Packing gallery](https://jonathangun.github.io/packing-gallery/): disks and polygons packed on a flat torus.
 - [Polygons in curved space](https://jonathangun.github.io/curved-polygon-containment/): one or two polygons inside a polygon, on a sphere or a hyperbolic plane.
 
