@@ -3,59 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jonathan Gunawan</title>
-<meta name="description" content="Math puzzles I work on as a hobby, with Claude.">
+<title>Jonathan Yudi Gunawan</title>
+<meta name="description" content="Infrastructure engineer and competitive programmer. Math puzzles as a hobby, with Claude.">
 <style>
-  :root { --fg: #1b1b1b; --muted: #6b6b6b; --line: #e6e6e6; --link: #1b1b1b; --bg: #fdfdfc; }
-  @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e6; --muted: #9a9a97; --line: #2c2c2b; --link: #e8e8e6; --bg: #151515; } }
+  :root { --fg: #1b1b1b; --muted: #6b6b6b; --line: #e6e6e6; --bg: #fdfdfc; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e6; --muted: #9a9a97; --line: #2c2c2b; --bg: #151515; } }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 36rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
-  h1 { font-size: 1.35rem; font-weight: 600; margin: 0; }
-  .intro { color: var(--muted); margin: .25rem 0 2.5rem; }
-  h2 { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 2.25rem 0 .5rem; }
-  ul { list-style: none; margin: 0; padding: 0; }
-  li { padding: .7rem 0; border-top: 1px solid var(--line); }
-  li:last-child { border-bottom: 1px solid var(--line); }
-  a { color: var(--link); text-decoration-color: var(--line); text-underline-offset: 3px; }
+  main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem 3rem; }
+  h1 { font-size: 1.4rem; font-weight: 600; margin: 0; }
+  .role { color: var(--muted); margin: .15rem 0 1rem; }
+  .bio { margin: 0 0 .75rem; }
+  .links a { color: var(--muted); margin-right: 1rem; font-size: .9rem; }
+  h2 { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 3rem 0 .25rem; }
+  .sub { color: var(--muted); font-size: .9rem; margin: 0 0 .75rem; }
+  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
   a:hover { text-decoration-color: currentColor; }
+  .item { display: flex; gap: 1rem; align-items: center; padding: .8rem 0; border-top: 1px solid var(--line); text-decoration: none; }
+  .item:last-of-type { border-bottom: 1px solid var(--line); }
+  .item img { width: 72px; height: 72px; border-radius: 6px; flex: none; object-fit: cover; }
+  .item:hover .name { text-decoration: underline; text-underline-offset: 3px; }
   .name { font-weight: 500; }
-  .what { color: var(--muted); font-size: .94rem; margin: .1rem 0 0; }
-  .links { font-size: .85rem; margin-left: .5rem; }
-  .links a { color: var(--muted); margin-left: .5rem; }
-  footer { margin-top: 3rem; font-size: .85rem; color: var(--muted); }
-  footer a { color: var(--muted); margin-right: 1rem; }
+  .what { color: var(--muted); font-size: .92rem; margin: .1rem 0 0; line-height: 1.45; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Jonathan Gunawan</h1>
-  <p class="intro">Math puzzles I work on as a hobby, with Claude.</p>
+  <h1>Jonathan Yudi Gunawan</h1>
+  <p class="role">Infrastructure engineer · competitive programmer</p>
+  <p class="bio">I work on databases and cloud platforms at GoTo Financial. Before that, ICPC Asia regional silver and IEEExtreme top 100.
+    In my spare time I chase math records with Claude: packing problems, and puzzles that AI made too easy to race.</p>
+  <p class="links"><a href="https://jonathangun.github.io/personal-website/">CV</a><a href="https://github.com/JonathanGun">GitHub</a></p>
 
+  <section>
   <h2>Packing</h2>
-  <ul>
-    <li><a class="name" href="https://github.com/JonathanGun/friedman-packing-certificates">Friedman packing certificates</a>
-      <p class="what">Polygons and circles packed tighter than the values on Erich Friedman's Packing Center, each with a checked proof.</p></li>
-    <li><a class="name" href="https://github.com/JonathanGun/curved-polygon-containment">Curved polygon containment</a>
-      <p class="what">Proofs for PolyPack's one-piece curved problems.</p></li>
-    <li><a class="name" href="https://github.com/JonathanGun/platonic-packing">Platonic packing</a>
-      <p class="what">The smallest Platonic solid that holds n unit Platonic solids, with exact certificates.</p></li>
-    <li><a class="name" href="https://github.com/JonathanGun/square-packing-upper-bounds">Square packing upper bounds</a>
-      <p class="what">Exact witnesses for the smallest square that holds n unit squares.</p></li>
-  </ul>
+  <p class="sub">Fit n shapes into the smallest container. Every result comes with a checkable proof.</p>
+  <a class="item" href="https://github.com/JonathanGun/friedman-packing-certificates"><img src="img/friedman.png" alt="47 octagons packed in a hexagon">
+    <div><div class="name">Friedman packing certificates</div><p class="what">Polygons and circles packed tighter than the values on Erich Friedman's Packing Center.</p></div></a>
+  <a class="item" href="https://github.com/JonathanGun/square-packing-upper-bounds"><img src="img/squares.png" alt="127 unit squares in a square">
+    <div><div class="name">Square packing upper bounds</div><p class="what">Exact witnesses for the smallest square that holds n unit squares.</p></div></a>
+  <a class="item" href="https://github.com/JonathanGun/platonic-packing"><img src="img/platonic.png" alt="8 octahedra in a cube">
+    <div><div class="name">Platonic packing</div><p class="what">The smallest Platonic solid that holds n unit Platonic solids, with exact certificates.</p></div></a>
+  <a class="item" href="https://github.com/JonathanGun/curved-polygon-containment"><img src="img/curved.png" alt="A hexagon inside a curved 9-gon">
+    <div><div class="name">Curved polygon containment</div><p class="what">Proofs for one polygon in the smallest curved polygon.</p></div></a>
+  </section>
 
+  <section>
   <h2>Puzzles</h2>
-  <ul>
-    <li><a class="name" href="https://jonathangun.github.io/advent-2026/">Advent 2026</a><span class="links"><a href="https://github.com/JonathanGun/advent-2026">code</a></span>
-      <p class="what">Progress across 20+ December advent challenges, from code and CTF to logic puzzles.</p></li>
-    <li><a class="name" href="https://jonathangun.github.io/advent-of-code-arena/">Advent of Code Arena</a><span class="links"><a href="https://github.com/JonathanGun/advent-of-code-arena">code</a></span>
-      <p class="what">Advent of Code scored on more than speed, now that AI solves it in seconds.</p></li>
-  </ul>
-
-  <footer>
-    <a href="https://jonathangun.github.io/personal-website/">CV</a>
-    <a href="https://github.com/JonathanGun">GitHub</a>
-  </footer>
+  <p class="sub">December challenges, scored on more than speed.</p>
+  <a class="item" href="https://jonathangun.github.io/advent-2026/"><img src="img/advent-2026.png" alt="Advent 2026 tracker">
+    <div><div class="name">Advent 2026</div><p class="what">Progress across 20+ advent challenges, from code and CTF to logic puzzles.</p></div></a>
+  <a class="item" href="https://jonathangun.github.io/advent-of-code-arena/"><img src="img/advent-of-code-arena.png" alt="Advent of Code Arena">
+    <div><div class="name">Advent of Code Arena</div><p class="what">Advent of Code with new metrics: bytes, instructions, memory, esoteric languages.</p></div></a>
+  </section>
 </main>
 </body>
 </html>
