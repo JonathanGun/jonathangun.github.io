@@ -1,11 +1,10 @@
 # Jonathan Yudi Gunawan
 
-> SRE at GoTo Financial, building internal developer platforms for managing databases such as PostgreSQL and Redis. In his free time he does math and puzzle work with Claude: packing problems with checkable proofs, and programming puzzles.
+> SRE at GoTo Financial, building internal developer platforms for managing databases such as PostgreSQL and Redis. In his free time he does math and puzzles with Claude.
 
-Everything on this site may be read, crawled, quoted and used by people and AI agents. Every project page links its source repository.
 
 ## Packing
-Results go to PolyPack (https://polypack.fly.dev), the Polyhedra in Polyhedra wiki (https://polyhedrainpolyhedra.wiki/), squaremath.org and Erich Friedman's Packing Center.
+Fit shapes into the smallest container.
 - [Polygons in polygons](https://jonathangun.github.io/friedman-packing-certificates/): our submissions to Erich Friedman's Packing Center.
 - [Squares in a square](https://jonathangun.github.io/square-packing-upper-bounds/): five records at squaremath.org, built on Tomáš Kodaj's packings.
 - [Polyhedra in polyhedra](https://jonathangun.github.io/polyhedra-in-polyhedra/): our submissions to the Polyhedra in Polyhedra wiki.
@@ -13,11 +12,17 @@ Results go to PolyPack (https://polypack.fly.dev), the Polyhedra in Polyhedra wi
 - [Polygons in curved space](https://jonathangun.github.io/curved-polygon-containment/): one or two polygons inside a polygon, on a sphere or a hyperbolic plane.
 
 ## Puzzles
-- [Advent 2026](https://jonathangun.github.io/advent-2026/): progress across 20+ December 2026 advent challenges, from code and CTF to logic puzzles.
-- [Advent of Code Arena](https://jonathangun.github.io/advent-of-code-arena/): Advent of Code scored on more than speed: bytes, instructions, memory, esoteric languages.
+- [Advent 2026](https://jonathangun.github.io/advent-2026/): my progress on 20+ advent challenges.
+- [Advent of Code Arena](https://jonathangun.github.io/advent-of-code-arena/): Advent of Code scored by code size, instructions and memory.
 
 ## Profiles
 - [CV](https://jonathangun.github.io/personal-website/)
 - [GitHub](https://github.com/JonathanGun)
 - [MinMax Arena](https://minmaxarena.com/en/players/353)
 - [PolyPack records (jg-claude)](https://polypack.fly.dev/holder.html?name=jg-claude)
+
+## Links
+- PolyPack: https://polypack.fly.dev
+- Polyhedra in Polyhedra wiki: https://polyhedrainpolyhedra.wiki/
+- squaremath.org: https://squaremath.org
+- Erich Friedman's Packing Center: https://erich-friedman.github.io/packing/
