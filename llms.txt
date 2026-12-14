@@ -6,11 +6,11 @@ Everything on this site may be read, crawled, quoted and used by people and AI a
 
 ## Packing
 Results go to PolyPack (https://polypack.fly.dev), the Polyhedra in Polyhedra wiki (https://polyhedrainpolyhedra.wiki/), squaremath.org and Erich Friedman's Packing Center.
-- [Polygons in polygons](https://jonathangun.github.io/friedman-packing-certificates/): circles and regular polygons packed tighter than the values on Erich Friedman's Packing Center, each with an interval-arithmetic certificate and checker (check.py). Repo: https://github.com/JonathanGun/friedman-packing-certificates
-- [Squares in a square](https://jonathangun.github.io/square-packing-upper-bounds/): Tomáš Kodaj's packings of 127-305 unit squares from the Kaggle "Squares in Squares" competition, tightened and certified by us, registered in jlevy/squares (squaremath.org) as T-305 to T-309, with exact rational coordinates. Repo: https://github.com/JonathanGun/square-packing-upper-bounds
-- [Polyhedra in polyhedra](https://jonathangun.github.io/polyhedra-in-polyhedra/): 2,326 certified packings of Platonic, Archimedean and Catalan solids, prisms and antiprisms in 3D containers, 85 problem families, submitted to the Polyhedra in Polyhedra wiki (75 accepted with PR #190, the rest in 31 issues). Repo: https://github.com/JonathanGun/polyhedra-in-polyhedra
-- [Packing gallery](https://jonathangun.github.io/packing-gallery/): best known packings of disks and regular 3- to 8-gons on square and hexagonal flat tori, n = 1 to 30, one page per shape, from PolyPack.
-- [Polygons in curved space](https://jonathangun.github.io/curved-polygon-containment/): two proofs for PolyPack's curved problems, one regular polygon or two inside the smallest regular polygon on the sphere and the hyperbolic plane. Proof 1: https://github.com/JonathanGun/curved-polygon-containment/blob/main/proof.md . Proof 2: https://github.com/JonathanGun/curved-polygon-containment/blob/main/p2/proof-p2.md
+- [Polygons in polygons](https://jonathangun.github.io/friedman-packing-certificates/): our submissions to Erich Friedman's Packing Center.
+- [Squares in a square](https://jonathangun.github.io/square-packing-upper-bounds/): five records at squaremath.org, built on Tomáš Kodaj's packings.
+- [Polyhedra in polyhedra](https://jonathangun.github.io/polyhedra-in-polyhedra/): our submissions to the Polyhedra in Polyhedra wiki.
+- [Packing gallery](https://jonathangun.github.io/packing-gallery/): disks and polygons packed on a flat torus.
+- [Polygons in curved space](https://jonathangun.github.io/curved-polygon-containment/): one or two polygons inside a polygon, on a sphere or a hyperbolic plane.
 
 ## Puzzles
 - [Advent 2026](https://jonathangun.github.io/advent-2026/): progress across 20+ December 2026 advent challenges, from code and CTF to logic puzzles.
