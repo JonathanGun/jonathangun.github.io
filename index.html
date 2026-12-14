@@ -11,14 +11,14 @@
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://jonathangun.github.io/">
 <meta property="og:title" content="Jonathan Yudi Gunawan · SRE and math enthusiast">
-<meta property="og:description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs, curved polygon containment, Advent of Code.">
+<meta property="og:description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs (polygons, squares, polyhedra, curved space), Advent of Code.">
 <meta property="og:image" content="https://jonathangun.github.io/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Jonathan Yudi Gunawan, with four packing pictures">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jonathan Yudi Gunawan · SRE and math enthusiast">
-<meta name="twitter:description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs, curved polygon containment, Advent of Code.">
+<meta name="twitter:description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs (polygons, squares, polyhedra, curved space), Advent of Code.">
 <meta name="twitter:image" content="https://jonathangun.github.io/img/og.png">
 <meta name="theme-color" content="#151515">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jonathan Yudi Gunawan", "alternateName": "JonathanGun", "url": "https://jonathangun.github.io/", "image": "https://jonathangun.github.io/img/og.png", "jobTitle": "Site Reliability Engineer", "worksFor": {"@type": "Organization", "name": "GoTo Financial"}, "knowsAbout": ["Site reliability engineering", "PostgreSQL", "Redis", "Packing problems", "Computational geometry"], "sameAs": ["https://github.com/JonathanGun", "https://minmaxarena.com/en/players/353", "https://polypack.fly.dev/holder.html?name=jg-claude", "https://jonathangun.github.io/personal-website/"]}</script>
@@ -26,7 +26,7 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Jonathan Yudi Gunawan · SRE and math enthusiast</title>
-<meta name="description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs, curved polygon containment, Advent of Code.">
+<meta name="description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs (polygons, squares, polyhedra, curved space), Advent of Code.">
 <style>
   :root { --fg: #1b1b1b; --muted: #6b6b6b; --line: #e6e6e6; --bg: #fdfdfc; }
   @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e6; --muted: #9a9a97; --line: #2c2c2b; --bg: #151515; } }
@@ -59,15 +59,16 @@
 
   <section>
   <h2>Packing</h2>
-  <p class="sub">Fit n shapes into the smallest container. Every result comes with a checkable proof.</p>
+  <p class="sub">Fit shapes into the smallest container. Results go to <a href="https://polypack.fly.dev">PolyPack</a>, the <a href="https://polyhedrainpolyhedra.wiki/">Polyhedra in Polyhedra wiki</a>,
+    <a href="https://squaremath.org">squaremath.org</a> and <a href="https://erich-friedman.github.io/packing/">Erich Friedman's Packing Center</a>, each with a checkable proof.</p>
   <a class="item" href="https://github.com/JonathanGun/friedman-packing-certificates"><img src="img/friedman.png" width="72" height="72" loading="lazy" alt="47 octagons packed in a hexagon">
-    <div><div class="name">Friedman packing certificates</div><p class="what">Polygons and circles packed tighter than the values on Erich Friedman's Packing Center.</p></div></a>
-  <a class="item" href="https://github.com/JonathanGun/square-packing-upper-bounds"><img src="img/squares.png" width="72" height="72" loading="lazy" alt="127 unit squares in a square">
-    <div><div class="name">Square packing upper bounds</div><p class="what">Exact witnesses for the smallest square that holds n unit squares.</p></div></a>
-  <a class="item" href="https://github.com/JonathanGun/platonic-packing"><img src="img/platonic.png" width="72" height="72" loading="lazy" alt="8 octahedra in a cube">
-    <div><div class="name">Platonic packing</div><p class="what">The smallest Platonic solid that holds n unit Platonic solids, with exact certificates.</p></div></a>
+    <div><div class="name">Polygons in polygons</div><p class="what">Circles, triangles, squares and other polygons packed tighter than the values on Erich Friedman's Packing Center.</p></div></a>
+  <a class="item" href="https://jonathangun.github.io/square-packing-upper-bounds/"><img src="img/squares.png" width="72" height="72" loading="lazy" alt="127 unit squares in a square">
+    <div><div class="name">Squares in a square</div><p class="what">Five record packings of 127 to 305 unit squares, from the Kaggle Squares in Squares competition, registered at squaremath.org.</p></div></a>
+  <a class="item" href="https://github.com/alejandrozu/platonic-packing/issues?q=author%3AJonathanGun"><img src="img/platonic.png" width="72" height="72" loading="lazy" alt="8 octahedra in a cube">
+    <div><div class="name">Polyhedra in polyhedra</div><p class="what">Platonic, Archimedean and Catalan solids, prisms and antiprisms packed in 3D containers: over 2,000 certified improvements sent to the Polyhedra in Polyhedra wiki and posted on PolyPack.</p></div></a>
   <a class="item" href="https://jonathangun.github.io/curved-polygon-containment/"><img src="img/curved.png" width="72" height="72" loading="lazy" alt="A hexagon inside a curved 9-gon">
-    <div><div class="name">Curved polygon containment</div><p class="what">The smallest polygon that holds one or two polygons on the sphere and the hyperbolic plane, with proofs.</p></div></a>
+    <div><div class="name">Polygons in curved space</div><p class="what">The smallest polygon that holds one or two polygons on a sphere or a hyperbolic plane: two proofs for PolyPack's curved problems.</p></div></a>
   </section>
 
   <section>
