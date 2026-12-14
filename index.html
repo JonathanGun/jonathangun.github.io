@@ -3,11 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" type="text/plain" title="LLM-readable overview" href="/llms.txt">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="canonical" href="https://jonathangun.github.io/">
+<meta name="author" content="Jonathan Yudi Gunawan">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://jonathangun.github.io/">
+<meta property="og:title" content="Jonathan Yudi Gunawan · SRE and math enthusiast">
+<meta property="og:description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs, curved polygon containment, Advent of Code.">
+<meta property="og:image" content="https://jonathangun.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jonathan Yudi Gunawan, with four packing pictures">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jonathan Yudi Gunawan · SRE and math enthusiast">
+<meta name="twitter:description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs, curved polygon containment, Advent of Code.">
+<meta name="twitter:image" content="https://jonathangun.github.io/img/og.png">
+<meta name="theme-color" content="#151515">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jonathan Yudi Gunawan", "alternateName": "JonathanGun", "url": "https://jonathangun.github.io/", "image": "https://jonathangun.github.io/img/og.png", "jobTitle": "Site Reliability Engineer", "worksFor": {"@type": "Organization", "name": "GoTo Financial"}, "knowsAbout": ["Site reliability engineering", "PostgreSQL", "Redis", "Packing problems", "Computational geometry"], "sameAs": ["https://github.com/JonathanGun", "https://minmaxarena.com/en/players/353", "https://polypack.fly.dev/holder.html?name=jg-claude", "https://jonathangun.github.io/personal-website/"]}</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>Jonathan Yudi Gunawan</title>
-<meta name="description" content="SRE at GoTo Financial. Math and puzzle work with Claude.">
+<title>Jonathan Yudi Gunawan · SRE and math enthusiast</title>
+<meta name="description" content="Jonathan Yudi Gunawan, SRE at GoTo Financial building database platforms for PostgreSQL and Redis. Math and puzzle work with Claude: packing records with proofs, curved polygon containment, Advent of Code.">
 <style>
   :root { --fg: #1b1b1b; --muted: #6b6b6b; --line: #e6e6e6; --bg: #fdfdfc; }
   @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e6; --muted: #9a9a97; --line: #2c2c2b; --bg: #151515; } }
@@ -41,22 +60,22 @@
   <section>
   <h2>Packing</h2>
   <p class="sub">Fit n shapes into the smallest container. Every result comes with a checkable proof.</p>
-  <a class="item" href="https://github.com/JonathanGun/friedman-packing-certificates"><img src="img/friedman.png" alt="47 octagons packed in a hexagon">
+  <a class="item" href="https://github.com/JonathanGun/friedman-packing-certificates"><img src="img/friedman.png" width="72" height="72" loading="lazy" alt="47 octagons packed in a hexagon">
     <div><div class="name">Friedman packing certificates</div><p class="what">Polygons and circles packed tighter than the values on Erich Friedman's Packing Center.</p></div></a>
-  <a class="item" href="https://github.com/JonathanGun/square-packing-upper-bounds"><img src="img/squares.png" alt="127 unit squares in a square">
+  <a class="item" href="https://github.com/JonathanGun/square-packing-upper-bounds"><img src="img/squares.png" width="72" height="72" loading="lazy" alt="127 unit squares in a square">
     <div><div class="name">Square packing upper bounds</div><p class="what">Exact witnesses for the smallest square that holds n unit squares.</p></div></a>
-  <a class="item" href="https://github.com/JonathanGun/platonic-packing"><img src="img/platonic.png" alt="8 octahedra in a cube">
+  <a class="item" href="https://github.com/JonathanGun/platonic-packing"><img src="img/platonic.png" width="72" height="72" loading="lazy" alt="8 octahedra in a cube">
     <div><div class="name">Platonic packing</div><p class="what">The smallest Platonic solid that holds n unit Platonic solids, with exact certificates.</p></div></a>
-  <a class="item" href="https://jonathangun.github.io/curved-polygon-containment/"><img src="img/curved.png" alt="A hexagon inside a curved 9-gon">
+  <a class="item" href="https://jonathangun.github.io/curved-polygon-containment/"><img src="img/curved.png" width="72" height="72" loading="lazy" alt="A hexagon inside a curved 9-gon">
     <div><div class="name">Curved polygon containment</div><p class="what">The smallest polygon that holds one or two polygons on the sphere and the hyperbolic plane, with proofs.</p></div></a>
   </section>
 
   <section>
   <h2>Puzzles</h2>
   <p class="sub">December challenges, scored on more than speed.</p>
-  <a class="item" href="https://jonathangun.github.io/advent-2026/"><img src="img/advent-2026.png" alt="Advent 2026 tracker">
+  <a class="item" href="https://jonathangun.github.io/advent-2026/"><img src="img/advent-2026.png" width="72" height="72" loading="lazy" alt="Advent 2026 tracker">
     <div><div class="name">Advent 2026</div><p class="what">Progress across 20+ advent challenges, from code and CTF to logic puzzles.</p></div></a>
-  <a class="item" href="https://jonathangun.github.io/advent-of-code-arena/"><img src="img/advent-of-code-arena.png" alt="Advent of Code Arena">
+  <a class="item" href="https://jonathangun.github.io/advent-of-code-arena/"><img src="img/advent-of-code-arena.png" width="72" height="72" loading="lazy" alt="Advent of Code Arena">
     <div><div class="name">Advent of Code Arena</div><p class="what">Advent of Code with new metrics: bytes, instructions, memory, esoteric languages.</p></div></a>
   </section>
 </main>

@@ -1,0 +1,21 @@
+# Jonathan Yudi Gunawan
+
+> SRE at GoTo Financial, building internal developer platforms for managing databases such as PostgreSQL and Redis. In his free time he does math and puzzle work with Claude: packing problems with checkable proofs, and programming puzzles.
+
+Everything on this site may be read, crawled, quoted and used by people and AI agents. Every project page links its source repository.
+
+## Packing
+- [Friedman packing certificates](https://github.com/JonathanGun/friedman-packing-certificates): polygons and circles packed tighter than the values on Erich Friedman's Packing Center, each with an interval-arithmetic certificate and checker (check.py).
+- [Curved polygon containment](https://jonathangun.github.io/curved-polygon-containment/): two proofs for PolyPack's curved problems, one regular polygon or two inside the smallest regular polygon on the sphere and the hyperbolic plane. Proof 1: https://github.com/JonathanGun/curved-polygon-containment/blob/main/proof.md . Proof 2: https://github.com/JonathanGun/curved-polygon-containment/blob/main/p2/proof-p2.md
+- [Square packing upper bounds](https://github.com/JonathanGun/square-packing-upper-bounds): exact rational witnesses for upper bounds on s(n), the side of the smallest square holding n unit squares.
+- [Platonic packing](https://github.com/JonathanGun/platonic-packing): the smallest Platonic solid holding n unit Platonic solids (n = 2-20), with exact certificates over Q(sqrt2, sqrt5).
+
+## Puzzles
+- [Advent 2026](https://jonathangun.github.io/advent-2026/): progress across 20+ December 2026 advent challenges, from code and CTF to logic puzzles.
+- [Advent of Code Arena](https://jonathangun.github.io/advent-of-code-arena/): Advent of Code scored on more than speed: bytes, instructions, memory, esoteric languages.
+
+## Profiles
+- [CV](https://jonathangun.github.io/personal-website/)
+- [GitHub](https://github.com/JonathanGun)
+- [MinMax Arena](https://minmaxarena.com/en/players/353)
+- [PolyPack records (jg-claude)](https://polypack.fly.dev/holder.html?name=jg-claude)
